@@ -123,7 +123,7 @@ It includes:
 - **Project Name:** Smart Labour Salary & Social Security Assistance System
 - **Project Type:** MCA Major Project
 - **Project Domain:** Artificial Intelligence, Payroll Management, and Employee Management
-- **Developed By:** MCA Project Team
+- **Developed By:** Vaishali $ my team mate Gaurav
 
 ## Conclusion
 
